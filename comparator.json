@@ -1,0 +1,8 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos1076.erdos_1076.variants.four"
+  ],
+  "enable_nanoda": false
+}

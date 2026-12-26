@@ -1,0 +1,26 @@
+schema_version: "0.4"
+title: "Brown–Erdős–Sós Asymptotic for 3-Uniform Linear Hypergraphs (Erdős Problem 1076, k = 4)"
+description: >
+  Lean 4 formalization by Gemini Neon of the Brown–Erdős–Sós (1973) theorem
+  (Erdos1076.erdos_1076.variants.four from google-deepmind/formal-conjectures):
+  the maximum number of edges ex_3(n, F_4) in a 3-uniform hypergraph on n vertices
+  in which no 4 vertices span 2 edges satisfies ex_3(n, F_4) ~ n^2 / 6 as n -> infinity,
+  proved via double counting of pairs (upper bound) and Bose's (1939) Steiner triple
+  system construction on Z_t x Z_3 for odd t = 2k + 1 (lower bound).
+authors:
+  - name: "Hong Haomiao (洪浩淼)"
+    github: "dumbjack"
+    email: "281856524+dumbjack@users.noreply.github.com"
+  - name: "Gemini Neon"
+    role: "AI formalization"
+source:
+  repository: "https://github.com/google-deepmind/formal-conjectures"
+  file: "FormalConjectures/ErdosProblems/1076.lean"
+  theorems:
+    - "Erdos1076.erdos_1076.variants.four"
+references:
+  - "W. G. Brown, P. Erdős, and V. T. Sós, Some extremal problems on r-graphs, in New Directions in the Theory of Graphs, Academic Press, 1973, pp. 53–63."
+  - "R. C. Bose, On the construction of balanced incomplete block designs, Annals of Eugenics 9 (1939), 353–399."
+lean_version: "leanprover/lean4:v4.36.0"
+mathlib_rev: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+license: "Apache-2.0"
